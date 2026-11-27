@@ -1,0 +1,6 @@
+gradio
+tensorflow-cpu
+ultralytics
+pandas
+numpy
+Pillow
